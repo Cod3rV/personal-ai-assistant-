@@ -6,11 +6,10 @@
 
 import sys
 from getpass import getpass
-
 import openai
 from dotenv import dotenv_values, set_key
 
-MODEL = "google/gemma-4-26b-a4b-it:floor"  # change only if your instructor says so
+MODEL = "gemini-3.5-flash"  # change only if your instructor says so
 ENV_FILE = ".env"
 
 # What to tell you for each kind of error OpenRouter can send back
@@ -42,12 +41,12 @@ else:
 
 # 2. Send the model one test message
 print(f"Sending a test message to {MODEL} ...")
-client = openai.OpenAI(base_url="https://openrouter.ai/api/v1", api_key=key)
+client = openai.OpenAI(base_url="https://generativelanguage.googleapis.com/v1beta/openai/", api_key=key)
 try:
     response = client.chat.completions.create(
         model=MODEL,
         messages=[{"role": "user", "content": "Reply with exactly one word: ready"}],
-        max_tokens=50,
+        max_tokens=512,
     )
 except openai.APIConnectionError:
     stop("Couldn't reach OpenRouter. Check your internet connection and run this again.")

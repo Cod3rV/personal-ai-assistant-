@@ -13,8 +13,7 @@ from dotenv import load_dotenv
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
 TITLE = "Cod3rV's AI Assistant"
-SYSTEM_PROMPT = """You are a friendly, helpful assistant. You will help me with coding. We are learning the basics of python to start.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are a friendly, helpful assistant. You will help me with coding. We are learning the basics of python to start."""
 
 # ---------- Settings ----------
 MODEL = "gemini-3.5-flash"

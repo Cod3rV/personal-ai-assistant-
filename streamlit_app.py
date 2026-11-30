@@ -12,21 +12,32 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "My AI Assistant"
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
+TITLE = "Cod3rV's AI Assistant"
+SYSTEM_PROMPT = """You are a friendly, helpful assistant. You will help me with coding. We are learning the basics of python to start.
 Keep your answers short: two or three sentences."""
 
 # ---------- Settings ----------
-MODEL = "google/gemma-4-26b-a4b-it:floor"
+MODEL = "gemini-3.5-flash"
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 
 # On your Codespace, the key comes from .env. Once deployed, it comes
 # from the app's secrets. Either way, it never appears in this file.
 load_dotenv()
+api_key = os.getenv("OPENROUTER_API_KEY", "").strip()
+if not api_key:
+    try:
+        api_key = st.secrets["OPENROUTER_API_KEY"].strip()
+    except (FileNotFoundError, KeyError):
+        api_key = ""
+
+if not api_key:
+    st.error("Missing OPENROUTER_API_KEY. Set it in .env or Streamlit secrets.")
+    st.stop()
+
 client = openai.OpenAI(
-    base_url="https://openrouter.ai/api/v1",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
+    api_key=api_key,
 )
 
 st.title(TITLE)

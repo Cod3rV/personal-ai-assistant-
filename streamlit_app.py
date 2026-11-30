@@ -17,7 +17,7 @@ SYSTEM_PROMPT = """You are a friendly, helpful assistant. You will help me with 
 
 # ---------- Settings ----------
 MODEL = "gemini-3.5-flash"
-MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
+MAX_REPLY_TOKENS = 750  # the longest reply allowed, in tokens
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 
 # On your Codespace, the key comes from .env. Once deployed, it comes

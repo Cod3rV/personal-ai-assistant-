@@ -8,7 +8,6 @@ import json
 import logging
 import os
 import time
-
 import openai
 from dotenv import load_dotenv
 
@@ -62,7 +61,7 @@ logger = logging.getLogger("assistant")
 # your Codespace, and from the app's secrets once it is deployed.
 # Either way, the key never appears in this file.
 load_dotenv()
-MODEL = os.environ["gemini-3.5-flash"]
+MODEL = os.environ["LLM_MODEL"]
 if USE_PRACTICE_API:
     base_url = f"http://127.0.0.1:8765/{PRACTICE_API_MODE}/v1"
     api_key = "no-key-needed"

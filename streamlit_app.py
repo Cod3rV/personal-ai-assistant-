@@ -1,13 +1,15 @@
 """Your personal AI assistant.
 
 Run it from the terminal:
-    streamlit run app.py
+    streamlit run streamlit_app.py
+
 """
 
 import os
 
 import openai
 import streamlit as st
+import assistant
 from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------

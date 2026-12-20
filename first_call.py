@@ -16,7 +16,7 @@ MODEL = "gemini-3.5-flash"
 load_dotenv()
 client = OpenAI(
     base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
-    api_key=os.environ["OPENROUTER_API_KEY"],
+    api_key=os.environ["LLM_API_KEY"],
 )
 
 # The conversation is a list of messages. The system message sets the

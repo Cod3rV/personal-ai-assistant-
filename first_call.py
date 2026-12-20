@@ -9,13 +9,13 @@ import os
 from dotenv import load_dotenv
 from openai import OpenAI
 
-MODEL = "google/gemma-4-26b-a4b-it:floor"
+MODEL = "gemini-3.5-flash"
 
 # Read your key from the .env file, then connect to OpenRouter with it.
 # The key never appears in this file.
 load_dotenv()
 client = OpenAI(
-    base_url="https://openrouter.ai/api/v1",
+    base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
     api_key=os.environ["OPENROUTER_API_KEY"],
 )
 

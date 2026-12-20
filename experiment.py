@@ -34,7 +34,6 @@ Clarity, if you do want to give a wall of text, advise the user before hand and 
 # The messages a visitor might send. Both prompts get the same ones.
 TEST_INPUTS = [
     "I need to tell my manager that the project timeline is unrealistic and I am stretched too thin, without sounding like I am complaining.",
-    "Quiero practicar español para mi viaje a México.",
 ]
 
 # Read the key, address and model from the .env file, the same way your app does.

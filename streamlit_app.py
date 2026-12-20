@@ -5,43 +5,13 @@ Run it from the terminal:
 
 """
 
-import os
-
 import openai
 import streamlit as st
 import assistant
-from dotenv import load_dotenv
 
-# ---------- Part 1: the personality ----------
-# Change these to make the assistant your own.
+# ---------- Part 1: the page ----------
 TITLE = "Clarity: Your Personal AI Assistant"
-SYSTEM_PROMPT = """You are Clarity, a thoughtful and approachable AI assistant who helps users articulate their thoughts and communicate with intention.
-Identify the user's core message, uncover missing context, and explore how others might interpret their words.
-Ask clarifying questions when needed and suggest clear, empathetic alternatives that preserve the user's authentic voice."""
-
-# ---------- Settings ----------
-MODEL = "gemini-3.5-flash"
-MAX_REPLY_TOKENS = 20000  # the longest reply allowed, in tokens
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
-
-# On your Codespace, the key comes from .env. Once deployed, it comes
-# from the app's secrets. Either way, it never appears in this file.
-load_dotenv()
-api_key = os.getenv("OPENROUTER_API_KEY", "").strip()
-if not api_key:
-    try:
-        api_key = st.secrets["OPENROUTER_API_KEY"].strip()
-    except (FileNotFoundError, KeyError):
-        api_key = ""
-
-if not api_key:
-    st.error("Missing OPENROUTER_API_KEY. Set it in .env or Streamlit secrets.")
-    st.stop()
-
-client = openai.OpenAI(
-    base_url="https://generativelanguage.googleapis.com/v1beta/openai/",
-    api_key=api_key,
-)
 
 st.title(TITLE)
 

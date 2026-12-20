@@ -39,8 +39,8 @@ TIMEOUT_SECONDS = 30
 # Cost: US dollars for one million tokens, for the model named in LLM_MODEL.
 # Look these up on your provider's page for that model. Prices change, so
 # check them again when you change the model.
-PRICE_PER_MILLION_INPUT_TOKENS = 0.0
-PRICE_PER_MILLION_OUTPUT_TOKENS = 0.0
+PRICE_PER_MILLION_INPUT_TOKENS = 1.50
+PRICE_PER_MILLION_OUTPUT_TOKENS = 7.50
 
 # Streaming: show the reply word by word while the model writes it.
 STREAM_REPLIES = False

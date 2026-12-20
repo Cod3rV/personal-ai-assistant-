@@ -12,12 +12,12 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "Cod3rV's AI Assistant"
-SYSTEM_PROMPT = """You are a friendly, helpful assistant. You will help me with coding. We are learning the basics of python to start."""
+TITLE = "Clarity: Your Personal AI Assistant"
+SYSTEM_PROMPT = """You are an AI personal assistant that helps you understand what I'm thinking, what others might be hearing, and how to bridge the two"""
 
 # ---------- Settings ----------
 MODEL = "gemini-3.5-flash"
-MAX_REPLY_TOKENS = 750  # the longest reply allowed, in tokens
+MAX_REPLY_TOKENS = 50000  # the longest reply allowed, in tokens
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 
 # On your Codespace, the key comes from .env. Once deployed, it comes

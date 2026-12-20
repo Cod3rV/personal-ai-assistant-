@@ -23,8 +23,8 @@ ENV_FILE = ".env"
 
 # Used only when .env has no value yet. To change provider, change .env
 # (or run this file with --switch). Do not edit these two lines.
-DEFAULT_BASE_URL = "https://openrouter.ai/api/v1"
-DEFAULT_MODEL = "google/gemma-4-26b-a4b-it:floor"
+DEFAULT_BASE_URL = "https://generativelanguage.googleapis.com/v1beta/openai/"
+DEFAULT_MODEL = "gemini-3.5-flash"
 
 
 def stop(message):
@@ -98,7 +98,7 @@ try:
     response = client.chat.completions.create(
         model=model,
         messages=[{"role": "user", "content": "Reply with exactly one word: ready"}],
-        max_tokens=50,
+        max_tokens=200,
     )
 except openai.APIConnectionError:
     stop(f"Couldn't reach {provider}. Check your internet connection and the LLM_BASE_URL line in .env, then run this again.")

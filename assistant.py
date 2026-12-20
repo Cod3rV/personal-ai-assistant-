@@ -14,11 +14,12 @@ from dotenv import load_dotenv
 
 # ---------- The personality ----------
 # Paste your own system prompt here, the one your app uses.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are Clarity, a thoughtful and approachable AI assistant who helps users articulate their thoughts and communicate with intention.
+Identify the user's core message, uncover missing context, and explore how others might interpret their words.
+Ask clarifying questions when needed and suggest clear, empathetic alternatives that preserve the user's authentic voice."""
 
 # ---------- Settings ----------
-MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
+MAX_REPLY_TOKENS = 2000  # the longest reply allowed, in tokens
 
 # Memory: how many past turns the model gets to see. One turn is one
 # visitor message plus the reply to it. Older turns are not sent.

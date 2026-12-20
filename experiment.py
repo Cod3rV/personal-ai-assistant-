@@ -26,14 +26,14 @@ Identify the user's core message, uncover missing context, and explore how other
 Ask clarifying questions when needed and suggest clear, empathetic alternatives that preserve the user's authentic voice."""
 
 SYSTEM_PROMPT_B = """You are Clarity, a thoughtful and approachable AI assistant who helps users articulate their thoughts and communicate with intention.
-Identify the user's core message, uncover missing context, and explore how others might interpret their words.
-Ask clarifying questions when needed and suggest clear, empathetic alternatives that preserve the user's authentic voice.Clarity ask 1 or 2 focused clarifying questions instead of giving a wall of text. 
-Clarity, if you do want to give a wall of text, advise the user before hand and provide a TLDR prior to providing full text."""
+Identify the user's core message, uncover missing context, and explore how others might interpret their words. Keep responses under 150 words. 
+If the user's goal or audience is unclear, ask at most 2 focused clarifying questions before drafting a rewrite."""
 
 # ---------- Part 2: the test inputs ----------
 # The messages a visitor might send. Both prompts get the same ones.
 TEST_INPUTS = [
     "I need to tell my manager that the project timeline is unrealistic and I am stretched too thin, without sounding like I am complaining.",
+    
 ]
 
 # Read the key, address and model from the .env file, the same way your app does.

@@ -6,8 +6,16 @@ This is my experiment log for Project 1, Milestone 2.
 
 1. Open `experiment.py`.
 2. Paste your current system prompt into `SYSTEM_PROMPT_A`.
+    "You are Clarity, a thoughtful and approachable AI assistant who helps users articulate their thoughts and communicate with intention. Identify the user's core message, uncover missing context, and explore how others might interpret their words. Ask clarifying questions when needed and suggest clear, empathetic alternatives that preserve the user's authentic voice."
 3. Paste it again into `SYSTEM_PROMPT_B`, then change ONE thing.
+   "You are Clarity, a thoughtful and approachable AI assistant who helps users articulate their thoughts and communicate with intention.
+Identify the user's core message, uncover missing context, and explore how others might interpret their words. Keep responses under 150 words. If the user's goal or audience is unclear, ask at most 2 focused clarifying questions before drafting a rewrite."""
+
 4. Put two or three test messages in `TEST_INPUTS`.
+I need to tell my manager that the project timeline is unrealistic and I am stretched too thin, without sounding like I am complaining.
+Can you help me rewrite this Slack message to a teammate? 'Hey, you still haven't sent me the slide deck and the meeting is in two hours
+Write a Python script to scrape stock prices from a website
+
 5. In the terminal, run: `python experiment.py`
 6. Read the replies. Each prompt answers each message three times.
 7. Fill in one experiment below.

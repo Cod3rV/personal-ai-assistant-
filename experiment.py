@@ -33,7 +33,7 @@ Clarity, if you do want to give a wall of text, advise the user before hand and 
 # ---------- Part 2: the test inputs ----------
 # The messages a visitor might send. Both prompts get the same ones.
 TEST_INPUTS = [
-    "¿Dónde es el baño?",
+    "I need to tell my manager that the project timeline is unrealistic and I am stretched too thin, without sounding like I am complaining.",
     "Quiero practicar español para mi viaje a México.",
 ]
 
